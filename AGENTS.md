@@ -1,16 +1,11 @@
 # Digitful agent instructions
 
-Website source lives in this repository. Project handoffs, task prompts, proposals, QA records and working mockups live in the private repository https://github.com/tarekazz1/digitful-internal.
+This repository is the website source. Project records, task proposals, reports and approvals live in the private repository https://github.com/tarekazz1/digitful-internal.
 
-Before planning or implementing project work, use authenticated GitHub access to read the private repository's README.md, MIGRATION-2026-10-26.md and these files under docs/visual-refresh/:
-- MANAGER-START-HERE.md
-- TASK-QUEUE.md
-- HANDOFF.md
-- DECISIONS.md
-- DELTA-LOC-INVARIANT.md
+Before any project work, use authenticated GitHub access to read `CURRENT-STATE.md` at the root of that private repository, and follow it. It covers what is live, who decides what, the working rules and the known pitfalls. If you can't read it, stop and report before implementing anything.
 
-Follow the recorded scope and approval gates and, from Task 14 onward, the working rules in [section 2 of the performance cleanup plan](https://github.com/tarekazz1/digitful-internal/blob/main/docs/visual-refresh/PERFORMANCE-CLEANUP-PLAN-2026-11-05.md#2-working-rules-for-this-round-owner-decision-2026-11-05). If those private records are unavailable, report the missing context before implementing governed work. Do not invent decisions or treat historical proposals as current approval.
+Approval states are separate. The project manager approves proposals, KEEP and preview publication; only the owner approves a production release (any push to `main`, which deploys digitful.ca). Never infer approval from a proposal, review or completion message.
 
-Preserve pre-existing working-tree changes. Inspect current remote branch tips before committing or publishing; existing local checkouts may lag the deployed source. Local docs/visual-refresh/ copies are ignored working material and can be stale; verify them against the private repository before relying on them.
+Fetch and check the remote branch tips before starting and before committing. Never reset, force-push or rewrite branches.
 
-Commit website changes here and project records privately. Never copy internal records, credentials or client data back into this public repository. Owner KEEP, technical signoff and production authorization are separate states. Do not infer authority to publish from a review or proposal.
+Never copy internal records, credentials or client data into this public repository.
