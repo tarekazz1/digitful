@@ -118,6 +118,9 @@ const schemas = [organizationSchema, websiteSchema, ...pageSchemas].filter(Boole
     {canonicalUrl === 'https://digitful.ca/' && (
       <link rel="describedby" type="text/markdown" href="/knowledge/index.md" title="Digitful knowledge" />
     )}
+    {canonicalUrl === 'https://digitful.ca/' && (
+      <meta name="business-profile-verification" content="S5DYvDw8F4rMcmsEDmFd4m5JtWja820yyvNErCN_cs8" />
+    )}
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="alternate" type="application/rss+xml" title="Blog - Digitful" href="/rss.xml" />
     <title>{title}</title>
