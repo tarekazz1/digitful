@@ -1,31 +1,45 @@
 ---
-title: "Your New Website Looks Great. Google Can't Find It."
+title: Your New Website Looks Great. Google Can't Find It.
 seoTitle: "Website Redesign SEO: Keep Your Rankings | Digitful"
-description: "A redesign can wipe out the Google rankings your old pages earned. Here is how a redirect map, one change at a time and a launch checklist protect them."
-excerpt: "Most redesigns that lose rankings skip one dull spreadsheet. Map every old address to its new home, avoid the homepage shortcut and know what a normal dip looks like."
+description: >-
+  A redesign can wipe out the Google rankings your old pages earned. Here is how
+  a redirect map, one change at a time and a launch checklist protect them.
+excerpt: >-
+  Most redesigns that lose rankings skip one dull spreadsheet. Map every old
+  address to its new home, avoid the homepage shortcut and know what a normal
+  dip looks like.
 publishDate: 2026-12-15
-category: "SEO"
+category: SEO
 tags:
   - website redesign
   - site migration
   - redirects
   - technical SEO
-readingTime: "5 min read"
-draft: true
+readingTime: 5 min read
+draft: false
 cta:
-  heading: "Planning a redesign, or already seeing the drop?"
-  label: "Request An SEO Visibility Review"
-  href: "/contact/?service=seo"
-  text: "We'll check your redirect map, the pages that carry your rankings and what Search Console shows since launch, then tell you what to fix first."
+  heading: Planning a redesign, or already seeing the drop?
+  label: Request An SEO Visibility Review
+  href: /contact/?service=seo
+  text: >-
+    We'll check your redirect map, the pages that carry your rankings and what
+    Search Console shows since launch, then tell you what to fix first.
 faqs:
-  - question: "Will my rankings dip even if I do the redesign right?"
-    answer: "Probably a little, for a few weeks. A clean migration keeps the dip shallow and short."
-  - question: "Do I need redirects if my URLs don't change?"
-    answer: "No. If every address stays the same, there is nothing to forward. Do check that titles, page text and internal links survived the rebuild, because those can go missing too."
-  - question: "Can I remove the redirects after a few months?"
-    answer: "Google suggests keeping them for at least a year. Old bookmarks and links from other sites keep using the old addresses for much longer, so there is little reason to switch them off."
+  - question: Will my rankings dip even if I do the redesign right?
+    answer: >-
+      Probably a little, for a few weeks. A clean migration keeps the dip
+      shallow and short.
+  - question: Do I need redirects if my URLs don't change?
+    answer: >-
+      No. If every address stays the same, there is nothing to forward. Do check
+      that titles, page text and internal links survived the rebuild, because
+      those can go missing too.
+  - question: Can I remove the redirects after a few months?
+    answer: >-
+      Google suggests keeping them for at least a year. Old bookmarks and links
+      from other sites keep using the old addresses for much longer, so there is
+      little reason to switch them off.
 ---
-
 You spent four months on the redesign. The fonts are lovely. The photos finally look like your business. Launch day goes well, and then, about two weeks later, the phone gets quieter.
 
 Nothing looks broken. The site loads and the forms work. But the pages Google knew are gone, and the pages that replaced them are strangers. To a search engine, a redesign can look a lot like a brand new site that happens to live at your old address.
