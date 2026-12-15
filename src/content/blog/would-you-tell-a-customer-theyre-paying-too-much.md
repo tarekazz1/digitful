@@ -9,7 +9,7 @@ excerpt: >-
   Claude recommended Medium and I believed it. Here's how to make your own
   recommendations that believable, and the study that says it can also cost you
   customers.
-publishDate: 2026-12-15
+publishDate: 2026-12-05
 category: AI Growth Systems
 tags:
   - pricing
