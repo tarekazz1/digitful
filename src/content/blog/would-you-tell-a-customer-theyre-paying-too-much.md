@@ -1,32 +1,48 @@
 ---
-title: "Would You Tell a Customer They're Paying You Too Much?"
-seoTitle: "When Should Customers Spend More With You? | Digitful"
-description: "When should a customer spend more with you? How to make better package recommendations, review existing accounts and spot where well-meant advice can backfire."
-excerpt: "Claude recommended Medium and I believed it. Here's how to make your own recommendations that believable, and the study that says it can also cost you customers."
+title: Would You Tell a Customer They're Paying You Too Much?
+seoTitle: When Should Customers Spend More With You? | Digitful
+description: >-
+  When should a customer spend more with you? How to make better package
+  recommendations, review existing accounts and spot where well-meant advice can
+  backfire.
+excerpt: >-
+  Claude recommended Medium and I believed it. Here's how to make your own
+  recommendations that believable, and the study that says it can also cost you
+  customers.
 publishDate: 2026-12-15
-category: "AI Growth Systems"
+category: AI Growth Systems
 tags:
   - pricing
   - upselling
   - proposals
   - customer retention
   - sales process
-readingTime: "7 min read"
-draft: true
+readingTime: 7 min read
+draft: false
 cta:
-  heading: "Not sure when your clients should spend more?"
-  label: "Talk Through What To Fix First"
-  href: "/contact/"
-  text: "We'll look at your packages, your proposals and your recent clients, then help you decide when each client should move up, stay put or spend less."
+  heading: Not sure when your clients should spend more?
+  label: Talk Through What To Fix First
+  href: /contact/
+  text: >-
+    We'll look at your packages, your proposals and your recent clients, then
+    help you decide when each client should move up, stay put or spend less.
 faqs:
-  - question: "Isn't this just talking yourself out of sales?"
-    answer: "Sometimes you will. Agreeing what would justify a bigger purchase, and when you'll look at it again, gives you a reason to keep the conversation going."
-  - question: "Should I tell existing clients they're overpaying?"
-    answer: "Carefully. A field experiment found that calling customers about better-fitting plans made more of them leave. I'd agree on regular reviews from the start. The study didn't test whether that helps, so keep an eye on what happens to your own renewal rates."
-  - question: "What if my salespeople are paid on deal size?"
-    answer: "Check whether your commission structure gives them a financial reason to recommend a bigger package when a smaller one would do."
+  - question: Isn't this just talking yourself out of sales?
+    answer: >-
+      Sometimes you will. Agreeing what would justify a bigger purchase, and
+      when you'll look at it again, gives you a reason to keep the conversation
+      going.
+  - question: Should I tell existing clients they're overpaying?
+    answer: >-
+      Carefully. A field experiment found that calling customers about
+      better-fitting plans made more of them leave. I'd agree on regular reviews
+      from the start. The study didn't test whether that helps, so keep an eye
+      on what happens to your own renewal rates.
+  - question: What if my salespeople are paid on deal size?
+    answer: >-
+      Check whether your commission structure gives them a financial reason to
+      recommend a bigger package when a smaller one would do.
 ---
-
 Opus is one of Claude's AI models, and you can choose how hard it thinks. The harder it thinks, the faster you use up your allowance. When I opened the menu, the word "Recommended" sat next to Medium.
 
 ![Claude's effort menu, with a Recommended badge next to Medium](/assets/images/blog/claude-effort-menu.png)
