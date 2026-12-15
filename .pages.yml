@@ -1,0 +1,89 @@
+media:
+  input: public/assets/images/blog
+  output: /assets/images/blog
+
+content:
+  - name: blog
+    label: Blog posts
+    type: collection
+    path: src/content/blog
+    filename: '{primary}.md'
+    view:
+      fields: [title, publishDate, category, draft]
+      default: { sort: publishDate, order: desc }
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: seoTitle
+        label: SEO title
+        type: string
+        description: 'Optional. Shown in Google. Aim for under 60 characters.'
+      - name: description
+        type: text
+        required: true
+        description: 'Shown in Google under the title. Aim for 120 to 160 characters.'
+      - name: excerpt
+        type: text
+        required: true
+        description: 'Short summary shown on the blog list.'
+      - name: publishDate
+        label: Publish date
+        type: date
+        required: true
+        options:
+          format: 'yyyy-MM-dd'
+      - name: category
+        type: select
+        required: true
+        options:
+          values: [AI Growth Systems, Process Automation, SEO, Paid Ads]
+      - name: tags
+        type: string
+        list: true
+      - name: readingTime
+        label: Reading time
+        type: string
+        required: true
+        description: 'Written like **8 min read**.'
+      - name: draft
+        type: boolean
+        default: true
+        description: '**On** keeps the post off the live site. Turn it off when the post is ready.'
+      - name: cta
+        label: Call to action (end of post)
+        type: object
+        fields:
+          - name: heading
+            type: string
+          - name: label
+            label: Button text
+            type: string
+            required: true
+            default: 'Talk Through What To Fix First'
+          - name: href
+            label: Button link
+            type: string
+            required: true
+            default: '/contact/'
+          - name: text
+            type: text
+            required: true
+      - name: faqs
+        label: FAQs
+        type: object
+        list: true
+        fields:
+          - name: question
+            type: string
+            required: true
+          - name: answer
+            type: text
+            required: true
+      - name: body
+        label: Article
+        type: rich-text
+
+settings:
+  content:
+    merge: true
