@@ -18,7 +18,7 @@ tags:
   - ad copy
   - lead quality
 readingTime: 6 min read
-draft: true
+draft: false
 cta:
   heading: Would you approve the ads Google wrote for you?
   label: Request A Paid Ads Review
