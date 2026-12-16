@@ -93,7 +93,7 @@ These timings are starting points. A leaking pipe and a kitchen extension deserv
 
 For the first one, check whether your form tool saves incomplete entries, and only follow up with people who agreed to hear from you. Consent rules vary by country, so check the ones that apply where your customers live.
 
-For the second, make sure an automatic "Thanks for contacting us" email doesn't count as a reply. Otherwise the software can thank every customer politely while nobody deals with any of them. A [2011 study published in Harvard Business Review](https://www.mediapost.com/publications/article/147757/customer-leads-cant-wait-forever.html) found that 23% of the 2,241 US companies tested never replied to an online enquiry.
+For the second, make sure an automatic "Thanks for contacting us" email doesn't count as a reply. Otherwise the software can thank every customer politely while nobody deals with any of them. A [2011 study published in Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) found that 23% of the 2,241 US companies tested never replied to an online enquiry.
 
 For the third, if the customer already told you they'll decide next Friday, that date beats any five-day rule. Silence doesn't tell you whether the price was wrong, the timing was wrong or the email got buried.
 
