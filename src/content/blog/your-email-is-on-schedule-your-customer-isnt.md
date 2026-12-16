@@ -17,7 +17,7 @@ tags:
   - lead follow-up
   - customer journeys
 readingTime: 5 min read
-draft: true
+draft: false
 cta:
   heading: Which follow-ups are you missing?
   label: Talk Through Your Follow-Ups
