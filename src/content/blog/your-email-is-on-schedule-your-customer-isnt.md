@@ -6,7 +6,7 @@ description: >-
   outstanding quotes, and when a simple calendar reminder is enough.
 excerpt: >-
   Your customer started a quote on Tuesday. Your next email goes out on the
-  1st. How to follow up when people act, and when a calendar reminder is all
+  15th. How to follow up when people act, and when a calendar reminder is all
   you need.
 publishDate: 2026-12-16
 category: Process Automation
@@ -24,8 +24,7 @@ cta:
   href: /contact/?service=automation
   text: >-
     We'll look at how enquiries and quotes move through your business and help
-    you decide what to automate, what to assign to someone and what to leave
-    alone.
+    you decide which follow-ups to automate and which to leave to a person.
 faqs:
   - question: Do I need new software for triggered follow-ups?
     answer: >-
@@ -39,51 +38,47 @@ faqs:
     answer: >-
       It can be. Only message people who agreed to hear from you, check the
       rules where your customers live, and write about what would help them
-      next rather than what you watched them do.
+      next. Leave out what you watched them do.
 ---
-> **Too long; didn't scroll:** Your customer started a quote on Tuesday. Your next newsletter goes out on the 1st. Pick one moment you keep missing, decide what should happen next and give the follow-up a reason to stop. A calendar reminder might be all you need.
+> **TL;DR:** Hannah stopped halfway through your quote form on Tuesday. Your next newsletter goes out on the 15th. Pick one moment like that you keep missing, and decide what should happen next and when it should stop. For plenty of businesses, a reminder in your own calendar is all it takes.
 
-Someone fills in half of your quote form at 9:14 on a Tuesday morning. They give you their name and email, tick "kitchen", then stop at the question about budget.
+Hannah starts the quote form on your wedding photography website at 9:14 on a Tuesday morning. She gives her name, her email, the date and the venue, then stops at the question asking which package she wants.
 
-Nine days later they get your monthly newsletter. It has a photo of your team at bowling night.
+Twelve days later, your newsletter arrives. You send one on the 1st and the 15th, and this one has twenty photos from a barn wedding you shot in October.
 
-The newsletter went out exactly when it was meant to. It just wasn't meant for anyone in particular.
+Someone wrote that newsletter and scheduled it weeks ago. In the twelve days since Hannah left the form, nobody asked whether she needed a hand with it.
 
 ## Calendar or trigger?
 
-A scheduled email starts with a date. You're announcing your January offers, sending a newsletter or inviting customers to an event.
+A scheduled email goes out on a date you picked, like the newsletter or a seasonal offer. A triggered email goes out because something happened. A couple asks for a quote, say, and an email follows. Email tools call these automations or flows.
 
-A triggered follow-up starts with something that happened. Someone requested a quote, booked an appointment or finished a job with you. Email tools call these flows, journeys or automations.
-
-Sometimes the trigger is something that *didn't* happen. It's been two hours and nobody has answered an enquiry. That one might deserve an email to whoever was supposed to answer it.
+The trigger can also be something that didn't happen. If an enquiry has sat for two hours without a reply, an email goes to whoever was supposed to answer it. That one is for your team, so the couple never sees it.
 
 ![One customer over one month: they leave a quote form on day 3 and get a quote on day 6. Newsletters go out on days 1 and 15. Triggered follow-ups go out a few hours after the unfinished form, and five working days after the quote if nothing has happened](/assets/images/blog/calendar-vs-trigger.svg)
 
-You know when they stopped filling in the form. You don't know why.
+In the chart, the first follow-up helps her finish the form, and she gets your quote on day 6. The second waits five working days after that and stops if she replies.
 
 ## Could you fix the form instead?
 
-If half your prospective customers disappear at the question about budget, I'd have a good look at the question.
+If half the couples who start your form disappear at the package question, look at that question before you write a single follow-up. Plenty of them have no idea how many hours of coverage they need, which is partly why they're asking you. Others worry that whatever they tick will lock in the price.
 
-Maybe they have no idea what a kitchen costs. That's why they're asking you. Maybe they worry the number they type will decide the quote. Maybe they need to talk it over with someone first.
+An "I'm not sure yet" option, or a line on what most couples pick for a full day, might get more of them to the end.
 
-Try adding an "I'm not sure yet" option, or a few rough price ranges. You might find you need fewer follow-up emails.
+## What Klaviyo's numbers show
 
-## What the numbers say, and what they don't
+Klaviyo, an email platform, publishes [benchmarks](https://klaviyo.com/products/email-marketing/benchmarks) from more than 183,000 of its customers, broken down by type of online shop. Klaviyo calls automatic emails flows (the classic one goes to a shopper who left a full basket) and scheduled ones campaigns.
 
-Klaviyo, an email platform, publishes [benchmarks](https://klaviyo.com/products/email-marketing/benchmarks) from more than 183,000 of its customers, broken down by types of online shop. Its automated flows make up 5.3% of the emails sent and nearly 41% of attributed email revenue. The average click rate was 5.58% for automated flows and 1.69% for scheduled campaigns.
+Flows make up 5.3% of the emails those shops send and nearly 41% of attributed email revenue. "Attributed" means Klaviyo's software decided an email deserves the credit for a sale. The average click rate was 5.58% for flows and 1.69% for campaigns.
 
 ![In Klaviyo's ecommerce benchmarks, automated flows were 5.3% of emails sent and nearly 41% of attributed email revenue](/assets/images/blog/flows-vs-campaigns.svg)
 
-Someone who has just left a full basket was already halfway to buying. That interest was there before the email.
+Be careful with that 41%. Someone who left a full basket was already halfway to buying, and the figures can't tell you how many would have come back anyway. Keep that in mind when your email software starts taking credit for everything you sold this month.
 
-How many of those shoppers would have come back anyway? The figures can't tell you. Worth remembering when your email software starts taking credit for everything you sold this month.
+You don't have baskets, of course. Your closest equivalent is a half-finished enquiry form, or a quote sitting unanswered in a couple's inbox.
 
-If you renovate kitchens, nobody abandons a basket. They abandon a quote form, or the quote itself.
+## Three follow-ups worth setting up
 
-## Three places I'd look first
-
-These timings are starting points. A leaking pipe and a kitchen extension deserve rather different levels of urgency.
+If I photographed weddings, these are the three I'd set up first. The timings are starting points, since an enquiry for a wedding next month can't wait the way one for a wedding two years away can.
 
 | Moment | What starts it | What happens | When | What stops it |
 |---|---|---|---|---|
@@ -91,37 +86,23 @@ These timings are starting points. A leaking pipe and a kitchen extension deserv
 | Unanswered enquiry | Nobody has personally replied | Alert the person responsible | After two working hours | A person replies |
 | Outstanding quote | Quote sent with no agreed next step | Ask one useful question | After five working days | They reply, accept, decline or agree a date to decide |
 
-For the first one, check whether your form tool saves incomplete entries, and only follow up with people who agreed to hear from you. Consent rules vary by country, so check the ones that apply where your customers live.
+Following up a half-finished form only works if your form tool saves incomplete entries, and only with people who agreed to hear from you. Countries have different rules on that, so check the ones where your customers live. This is about as pushy as I'd get:
 
-For the second, make sure an automatic "Thanks for contacting us" email doesn't count as a reply. Otherwise the software can thank every customer politely while nobody deals with any of them. A [2011 study published in Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) found that 23% of the 2,241 US companies tested never replied to an online enquiry.
+> Hi Hannah, if you're still deciding between packages, I'm happy to talk you through what each one covers before you fill in the rest.
 
-For the third, if the customer already told you they'll decide next Friday, that date beats any five-day rule. Silence doesn't tell you whether the price was wrong, the timing was wrong or the email got buried.
+The two-hour alert goes to your team. Make sure an automatic "Thanks for contacting us" doesn't count as a reply, or the software will thank every couple politely while nobody deals with them. A [2011 study published in Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) found that 23% of the 2,241 US companies tested never replied to an online enquiry. The alert itself can be blunt:
 
-## What would you actually say?
+> Daniel asked about a June wedding at 10:30. It's 12:30 and nobody has replied. Can you pick this up?
 
-For the unfinished kitchen enquiry:
+Quotes that go quiet are harder to read. If the couple said they'll decide after visiting the venue next Friday, wait until after Friday. If they've simply gone quiet, it could be the price or an email buried under forty others from caterers and florists, and you won't know which until you ask something they can answer:
 
-> Hi Sarah, if you're still working out what to budget for the kitchen, we're happy to talk you through a few price ranges before you fill in the rest.
+> Hi Hannah, would it help if I priced the ceremony and the reception separately? That way you can see what a shorter day would cost.
 
-For the internal alert:
+## When a reminder in your calendar is enough
 
-> Sarah requested a kitchen quote at 9:14. It's 11:14 and nobody has replied. Can you pick this up?
+If you get eight enquiries a month and answer them all yourself, I'd start with a reminder in your own calendar to follow up by hand. I'd think again if each of those eight is a $6,000 booking and you can only shoot one wedding a Saturday.
 
-For the outstanding quote:
-
-> Hi Sarah, would it help if I priced the cabinets and the worktops separately? That way you can see where there's room to bring the total down.
-
-Which of those would you be happy to receive?
-
-## When a reminder is enough
-
-If you get eight enquiries a month, handle them yourself and rarely miss one, I'd start with a calendar reminder.
-
-Mind you, if those eight enquiries are for $80,000 building projects, I'd want to know very quickly if one went unanswered.
-
-Ask yourself two questions. How often do we miss this? What does it cost us when we do? If the answers are "hardly ever" and "very little", keep your money.
-
-If you do build something, measure the number it's supposed to change.
+It comes down to how often you miss this and what it costs you when you do. If the answers are "hardly ever" and "very little", I wouldn't pay for software. If you do set something up, measure the number it's meant to change.
 
 | Follow-up | What to measure |
 |---|---|
@@ -129,17 +110,16 @@ If you do build something, measure the number it's supposed to change.
 | Internal alert | How many enquiries get a personal reply within the agreed time |
 | Outstanding quote | How many customers respond, and how many eventually accept |
 
-## Rules that stop it getting weird
+## Before you switch anything on
 
-- **Give every trigger an exit.** "Did you forget something?" loses its charm when it arrives after they've paid.
-- **Write about their next step.** "Want me to price the cabinets separately?" helps. "We noticed you viewed our pricing page four times" does not.
-- **Limit the follow-ups.** Two unanswered messages is a hint. Five is a pattern.
-- **Check what else they're receiving.** Your quote reminder, newsletter and review request might each be perfectly reasonable. All three before lunch is another matter.
+Every follow-up needs a point where it stops. A "Did you forget something?" email that turns up after the couple has paid their deposit tells them nobody is watching. Decide in advance when to give up, too. I'd stop after two unanswered messages.
+
+Write about what would help them next. "Want me to price the ceremony on its own?" is useful. "We noticed you viewed our pricing page four times" makes people wonder what else you've been watching.
+
+And look at what else the same person is getting from you. A quote reminder and your newsletter can each be fine on their own, but both on the same morning, to someone who hasn't booked yet, is a lot.
 
 ## Try one this week
 
-Pick one moment you keep missing. On a sticky note, write down what starts it, what should happen, who's responsible, how long you'll wait and what makes it stop.
+Pick one moment you keep missing and write it on a sticky note: what starts it, what should happen, who's responsible, how long you'll wait and what makes it stop. If you can't fill in that last part yet, I'd hold off building it.
 
-If you can't fill in the last part, don't build it yet.
-
-And maybe keep the bowling photos for people who aren't halfway through a quote.
+Then look again in a month. If more couples finished the form, pick the next moment. If nothing changed, switch it off and have another look at the form.
