@@ -46,13 +46,13 @@ Hannah starts the quote form on your wedding photography website at 9:14 on a Tu
 
 Twelve days later, your newsletter arrives. You send one on the 1st and the 15th, and this one has twenty photos from a barn wedding you shot in October.
 
-Someone wrote that newsletter and scheduled it weeks ago. In the twelve days since Hannah left the form, nobody asked whether she needed a hand with it.
+You wrote that newsletter and scheduled it weeks ago. In the twelve days since Hannah left the form, nobody asked whether she needed help finishing it.
 
 ## Calendar or trigger?
 
-A scheduled email goes out on a date you picked, like the newsletter or a seasonal offer. A triggered email goes out because something happened. A couple asks for a quote, say, and an email follows. Email tools call these automations or flows.
+A scheduled email goes out on a date you picked, like the newsletter or a seasonal offer. A triggered email goes out because something happened. For example, someone asks for a quote and an email follows automatically. Email tools call these automations or flows.
 
-The trigger can also be something that didn't happen. If an enquiry has sat for two hours without a reply, an email goes to whoever was supposed to answer it. That one is for your team, so the couple never sees it.
+A trigger can also be something that didn't happen. If an enquiry goes two hours without a reply, the tool can email you a reminder to answer it. The reminder goes to you, not to the couple.
 
 ![One customer over one month: they leave a quote form on day 3 and get a quote on day 6. Newsletters go out on days 1 and 15. Triggered follow-ups go out a few hours after the unfinished form, and five working days after the quote if nothing has happened](/assets/images/blog/calendar-vs-trigger.svg)
 
@@ -60,9 +60,9 @@ In the chart, the first follow-up helps her finish the form, and she gets your q
 
 ## Could you fix the form instead?
 
-If half the couples who start your form disappear at the package question, look at that question before you write a single follow-up. Plenty of them have no idea how many hours of coverage they need, which is partly why they're asking you. Others worry that whatever they tick will lock in the price.
+If lots of couples who start your form stop at the package question, look at that question before you set up any follow-ups. Plenty of them have no idea how many hours of coverage they need, which is partly why they're asking you. Others worry that whatever they tick will lock in the price.
 
-An "I'm not sure yet" option, or a line on what most couples pick for a full day, might get more of them to the end.
+An "I'm not sure yet" option, or a line on what most couples pick for a full day, might get more of them to the end of the form.
 
 ## What Klaviyo's numbers show
 
@@ -72,7 +72,7 @@ Flows make up 5.3% of the emails those shops send and nearly 41% of attributed e
 
 ![In Klaviyo's ecommerce benchmarks, automated flows were 5.3% of emails sent and nearly 41% of attributed email revenue](/assets/images/blog/flows-vs-campaigns.svg)
 
-Be careful with that 41%. Someone who left a full basket was already halfway to buying, and the figures can't tell you how many would have come back anyway. Keep that in mind when your email software starts taking credit for everything you sold this month.
+Be careful with that 41%. Someone who left a full basket was already halfway to buying, and the figures can't tell you how many would have come back anyway.
 
 You don't have baskets, of course. Your closest equivalent is a half-finished enquiry form, or a quote sitting unanswered in a couple's inbox.
 
@@ -83,16 +83,16 @@ If I photographed weddings, these are the three I'd set up first. The timings ar
 | Moment | What starts it | What happens | When | What stops it |
 |---|---|---|---|---|
 | Unfinished enquiry | Customer agreed to hear from you, then left the form incomplete | Offer help finishing the enquiry | A few hours later | They finish, get in touch some other way or say no |
-| Unanswered enquiry | Nobody has personally replied | Alert the person responsible | After two working hours | A person replies |
+| Unanswered enquiry | Nobody has personally replied | Remind yourself, or whoever answers enquiries | After two working hours | A person replies |
 | Outstanding quote | Quote sent with no agreed next step | Ask one useful question | After five working days | They reply, accept, decline or agree a date to decide |
 
 Following up a half-finished form only works if your form tool saves incomplete entries, and only with people who agreed to hear from you. Countries have different rules on that, so check the ones where your customers live. This is about as pushy as I'd get:
 
 > Hi Hannah, if you're still deciding between packages, I'm happy to talk you through what each one covers before you fill in the rest.
 
-The two-hour alert goes to your team. Make sure an automatic "Thanks for contacting us" doesn't count as a reply, or the software will thank every couple politely while nobody deals with them. A [2011 study published in Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) found that 23% of the 2,241 US companies tested never replied to an online enquiry. The alert itself can be blunt:
+The two-hour reminder goes to you, or to whoever answers enquiries if you have help. Make sure an automatic "Thanks for contacting us" doesn't count as a reply, or the software will thank every couple politely while nobody deals with them. A [2011 study published in Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) found that 23% of the 2,241 US companies tested never replied to an online enquiry. The reminder itself can be blunt:
 
-> Daniel asked about a June wedding at 10:30. It's 12:30 and nobody has replied. Can you pick this up?
+> Daniel asked about a June wedding at 10:30. It's 12:30 and he hasn't had a reply yet.
 
 Quotes that go quiet are harder to read. If the couple said they'll decide after visiting the venue next Friday, wait until after Friday. If they've simply gone quiet, it could be the price or an email buried under forty others from caterers and florists, and you won't know which until you ask something they can answer:
 
